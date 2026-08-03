@@ -1,9 +1,8 @@
 streamlit
+tensorflow
 keras
 pillow
+numpy
 gdown
-opencv-python-headless
-tensorflow==2.16.1
-numpy==1.26.4
 opencv-python-headless
 h5py

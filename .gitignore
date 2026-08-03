@@ -1,0 +1,9 @@
+# Data
+CIFAKE/
+dataset_final/
+Deep-vs-Real/
+Fake-vs-Real/
+
+# Python cache
+__pycache__/
+.ipynb_checkpoints/

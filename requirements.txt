@@ -1,0 +1,7 @@
+streamlit
+tensorflow
+keras
+pillow
+numpy
+gdown
+opencv-python-headless
